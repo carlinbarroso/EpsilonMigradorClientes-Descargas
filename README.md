@@ -1,8 +1,8 @@
 # Epsilon Migrador Clientes
 
-[Descargar la revisión 4 para Windows](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.14-rev4/EpsilonMigradorClientes-3.0.14-rev4.zip)
+[Descargar Epsilon Migrador de Clientes 3.0.16 para Windows](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/download/v3.0.16/EpsilonMigradorClientes-3.0.16.zip) · [Ver la publicación en GitHub](https://github.com/carlinbarroso/EpsilonMigradorClientes-Descargas/releases/tag/v3.0.16)
 
-Esta versión prepara archivos TPS para Epsilon 3.0.14.
+Esta versión prepara archivos TPS para Epsilon 3.0.16.
 
 1. Cerrá Epsilon en todos los puestos que usan los datos y guardá un respaldo.
 2. Extraé los seis archivos del ZIP juntos y abrí **EpsilonMigradorClientes.exe**.
@@ -12,4 +12,4 @@ Esta versión prepara archivos TPS para Epsilon 3.0.14.
 
 **SHA-256 del ZIP**
 
-CCC44BB89090640562E82ECB4C43B92F8D04387F1CACD35D04B991490D50C33E
+12644BE45FEE08CF4FF9EA1A3BA27EBDE02B0CCFAF260F79F82B6BD9A4F3BA1A
